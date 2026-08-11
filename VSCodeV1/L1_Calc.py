@@ -23,14 +23,9 @@ def L1_Vel(L2, L3, Z): #Change in Length
 
 def L1_Accel(L2, L3, Z): #Change in Vel
     # Law of Cosines
-    d2L1dt2 = (-L2 * np.sin(Z)) - (np.sqrt((L3**2) - (L2**2 * (np.sin(Z))**2)))
+    d2L1dt2 = (-L2 * np.cos(Z)) - ((L2**2)(np.cos(Z)**2 - np.sin(Z)**2)) - /(np.sqrt((L3**2) - (L2**2 * (np.sin(Z))**2))) 
 
     return d2L1dt2
-
-class Stepper_Motor():
-    def NumberofSteps():
-
-        return 
     
     def reset(self):
         self.current_step = 0
